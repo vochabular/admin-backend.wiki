@@ -1,4 +1,4 @@
 # ERD
 
-![](https://ibb.co/B6sKJtm)
+![](https://i.ibb.co/HPgpyV0/vo-CHabular-ERD.png)
 ![My Unicorn](https://github.com/unicorn.png)
