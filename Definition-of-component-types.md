@@ -1,0 +1,139 @@
+# Title
+```
+{
+    "type":"title",
+    "icon":"tbd",
+    "settings":{
+        "languages":[
+            "DE",
+            "CH",
+            "Native"
+        ]
+    }
+}
+```
+Childs: None
+
+# Text
+```
+{
+    "type":"text",
+    "icon":"tbd",
+    "settings":{
+        "languages":[
+            "DE",
+            "CH",
+            "Native"
+        ]
+    }
+}
+```
+Childs: None
+
+# Dialogue
+```
+{
+    "type":"dialogue",
+    "icon":"tbd",
+    "settings":{ }
+}
+```
+Childs: Title, Text, Illustration, Bubble
+
+# Bubble
+```
+{
+    "type":"bubble",
+    "icon":"tbd",
+    "settings":{
+        "characters":[
+
+        ],
+        "is_formal":[
+            true,
+            false
+        ],
+        "audio_url":""
+    }
+}
+```
+
+Childs: Bubble_item
+
+# Bubble_item
+```
+{
+    "type":"bubble_item",
+    "icon":"tbd",
+    "settings":{
+        "character":""
+    }
+}
+```
+Childs: Text
+
+# Voggi
+```
+{
+    "type":"voggi",
+    "icon":"tbd",
+    "settings":{ }
+}
+```
+Childs: None
+
+# Illustration
+```
+{
+    "type":"illustration",
+    "icon":"tbd",
+    "settings":{
+        "url":""
+    }
+}
+```
+Childs: None
+
+# Link
+```
+{
+    "type":"link",
+    "icon":"tbd",
+    "settings":{
+        "url":""
+    }
+}
+```
+Childs: Text (Display text, is translatable)
+
+# Table
+```
+{
+    "type":"table",
+    "icon":"tbd",
+    "settings":{
+        "n_columns":""
+    }
+}
+```
+Childs: row
+
+# Row
+```
+{
+    "type":"row",
+    "icon":"tbd",
+    "settings":{ }
+}
+```
+Childs: cell
+
+# Cell
+```
+{
+    "type":"row",
+    "icon":"tbd",
+    "settings":{ }
+}
+```
+Childs: text, table
