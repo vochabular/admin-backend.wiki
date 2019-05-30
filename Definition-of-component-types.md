@@ -15,6 +15,7 @@
 Childs: None
 
 # Text
+--> Needs to support bold, underline, italic
 ```
 {
     "type":"text",
@@ -139,3 +140,12 @@ Childs: cell
 }
 ```
 Childs: text, table
+
+
+# NewWords-Component
+--> Replacement for footnote
+
+````
+TBD
+````
+
