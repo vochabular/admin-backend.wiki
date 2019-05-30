@@ -88,7 +88,9 @@ Childs: None
     "type":"illustration",
     "icon":"tbd",
     "settings":{
-        "url":""
+        "url":"",
+        "sketch_url": "",
+        "instruction_description": ""
     }
 }
 ```
