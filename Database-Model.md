@@ -1,3 +1,3 @@
 # ERD
 
-![ERD](https://i.ibb.co/N6xQQ8N/Vochabular-ERM.png)
+![ERD](https://i.ibb.co/b2DS3qM/vochabular-erm.png)
