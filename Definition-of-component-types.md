@@ -15,7 +15,6 @@
 Childs: None
 
 # Text
---> Needs to support bold, underline, italic
 ```
 {
     "type":"text",
@@ -25,7 +24,12 @@ Childs: None
             "DE",
             "CH",
             "Native"
-        ]
+        ],
+        "styling": [
+            "bold",
+            "italic",
+            "underline"
+        ],
     }
 }
 ```
