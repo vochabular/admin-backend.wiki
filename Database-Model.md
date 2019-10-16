@@ -1,3 +1,3 @@
 # ERD
 
-![ERD](https://i.ibb.co/k4zGwBG/ERM.png)
+![ERD](https://i.ibb.co/KKFnRq8/ERM.png)
