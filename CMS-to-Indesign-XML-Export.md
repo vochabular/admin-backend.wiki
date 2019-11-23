@@ -1,9 +1,12 @@
 # CMS to Indesign XML Export
 
 Current InDesing files: https://drive.google.com/drive/folders/12Bibe5SpTl07HGRvS6ti61KCBicmET0b
+
 XML to InDesing tests: https://drive.google.com/drive/folders/169KEzenI3YTHUOeBn-57qICAp7yxB2t5
 
+
 Tags to use for XML export:
+
 ![](https://i.ibb.co/HYrMSXG/image-1.png)
 ![](https://i.ibb.co/ds95hdf/image.png)
 
