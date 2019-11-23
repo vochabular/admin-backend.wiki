@@ -1,5 +1,12 @@
 # CMS to Indesign XML Export
 
+Current InDesing files: https://drive.google.com/drive/folders/12Bibe5SpTl07HGRvS6ti61KCBicmET0b
+XML to InDesing tests: https://drive.google.com/drive/folders/169KEzenI3YTHUOeBn-57qICAp7yxB2t5
+
+Tags to use for XML export:
+![](https://i.ibb.co/HYrMSXG/image-1.png)
+![](https://i.ibb.co/ds95hdf/image.png)
+
 * Initial export is done from CMS
 * No import from CMS to Indesign
 * If CMS content is changed and Indesign got the layout we need to merge the XML from the CMS and the XML from the Indesign. Merging is done by the CMS. For this, the XML from Indesign has to be provided to the CMS.
