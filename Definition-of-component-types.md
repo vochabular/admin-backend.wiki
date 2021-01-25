@@ -138,7 +138,7 @@ Childs: cell
 # Cell
 ```
 {
-    "type":"row",
+    "type":"cell",
     "icon":"tbd",
     "settings":{ }
 }
@@ -152,4 +152,33 @@ Childs: text, table
 ````
 TBD
 ````
+# Proposal:
+# unordered listing
+```
+{
+    "type": "ul",
+    "icon": "tbd",
+    "settings": { }
+}
+```
+Childs: Text
 
+# ordered listing
+```
+{
+    "type": "ol",
+    "icon": "tbd",
+    "settings": { }
+}
+```
+Childs: Text
+
+# text box
+```
+{
+    "type": "text_box",
+    "icon": "tbd",
+    "settings": { }
+}
+```
+Childs: Text, ordered list, unordered list, table
